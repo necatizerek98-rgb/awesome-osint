@@ -1188,6 +1188,7 @@ algorithms, knowledgebase and AI technology.
 * [Inspire Geoportal](https://inspire-geoportal.ec.europa.eu)
 * [Instant Google Street View](https://www.instantstreetview.com)
 * [InstantAtlas](https://www.instantatlas.com)
+* [IntelMap](https://intelmap.io/en) - Live map of conflict and military events compiled from 1,400+ open sources, with source links and confidence labels.
 * [KartaView](https://kartaview.org/map/)
 * [Leaflet](https://leafletjs.com)
 * [Liveuamap](https://liveuamap.com/)
